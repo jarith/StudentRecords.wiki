@@ -1,6 +1,0 @@
- - [IDE PyCharm 2016.2](#1)
- - [Python 2.7 и pip](#2)
- - [Virtualenv и virtualenvwrapper](#3)
- - [Django 1.10.1](#4)
- - [Apache](#5)
- - [MongoDb](#6)
